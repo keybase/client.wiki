@@ -1,5 +1,3 @@
-# OSX
-
 ## Environments
 
 An environment consists of:
