@@ -7,8 +7,6 @@ An environment consists of:
 * Launchd label
 * Other flags (like debug)
 
-Current built-in environments are configured in [KBEnvironment]. (https://github.com/keybase/client/blob/master/osx/Keybase/System/KBEnvironment.m). At some point, we might want the ability to add environments.
-
 The default home directory for an environment is is: `~/Library/Application Support/Keybase/{LaunchdLabel}`. 
 
 ## Launchd
@@ -48,6 +46,8 @@ For example, the launchd plist installed for localhost environment is:
 ```
 
 I think its a good idea to use the launchd label as the identifier for logs, home, etc. so its clear where keybased state is located.
+
+Current built-in environments are configured in [KBEnvironment](https://github.com/keybase/client/blob/master/osx/Keybase/System/KBEnvironment.m).
 
 Keybase could be installed via a package or homebrew then the keybased binary might live somewhere else. Also the home directory could match the users home directory instead of `~/Library/Application Support/Keybase/{LaunchdLabel}`. (Whether to use OSX app conventions or unix conventions is a question here?)
 
