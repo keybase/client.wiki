@@ -80,6 +80,12 @@ If Keybase was installed via homebrew or package, the plist might look like:
 
 It's appropriate to specify `~/Library/Logs/Keybase` as the base directory for logging so it appears in the Console.app.
 
+### Multiple Environments
+
+Environments are setup so you can have many set up and running at once, hitting different API servers and using different home directories at once. In debug mode, when the Keybase.app starts up it will ask which environment you want to connect to. A special "Manual" environment is included so if you are running the keybased client manually from source (not through launchd), you can connect to that as well.
+
+![Choose Env](https://dl-web.dropbox.com/get/Apps/Glui/2015-04-10%20at%203.14%20PM%20(1).png?_subject_uid=24530&w=AAA36Skjzlc0yBO7JTaDaMVuSBUGss_UIauMzv739f3EMw)
+
 ## Keybase CLI
 
 The keybase command line client is located in the app bundle at `/Applications/Keybase.app/Contents/SharedSupport/bin/keybase` and is symlinked to `/usr/local/bin/`. This is consistent with how apps work, such as SublimeText and the `subl` command.
