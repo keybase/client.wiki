@@ -49,7 +49,7 @@ I think its a good idea to use the launchd label as the identifier for logs, hom
 
 Current built-in environments are configured in [KBEnvironment](https://github.com/keybase/client/blob/master/osx/Keybase/System/KBEnvironment.m).
 
-Keybase could be installed via a package or homebrew then the keybased binary might live somewhere else. Also the home directory could match the users home directory instead of `~/Library/Application Support/Keybase/{LaunchdLabel}`. (Whether to use OSX app conventions or unix conventions is a question here?)
+Keybase could be installed via a package or homebrew then the keybased binary might live somewhere else. (Whether to use OSX app conventions or unix conventions for the home directory is a question here?)
 
 If Keybase was installed via homebrew or package, the plist might look like:
 
