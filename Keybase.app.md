@@ -82,7 +82,7 @@ It's appropriate to specify `~/Library/Logs/Keybase` as the base directory for l
 
 ### Multiple Environments
 
-Environments are setup so you can have many keybased set up and running at once, hitting different API servers and using different home directories. In debug mode, when the Keybase.app starts up it will ask which environment you want to connect to. A special "Manual" environment is included so if you are running the keybased client manually from source (not through launchd), you can connect to that as well.
+Environments are setup so you can have many keybased set up and running at once, hitting different API servers and using different home directories. In debug mode, when the Keybase.app starts up it will ask which environment you want to connect to. A special "Manual" environment is included so if you are running the keybased manually from source (not through launchd), you can connect to that as well.
 
 ## Keybase CLI
 
