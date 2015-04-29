@@ -11,13 +11,13 @@ The default home directory for an environment is is: `~/Library/Application Supp
 
 ## Launchd
 
-### keybased
+[KBLaunchCtl](https://github.com/keybase/client/blob/master/osx/Keybase/System/KBLaunchCtl.m) creates the launchd.plist(s) for an environment.
 
-[KBLaunchCtl](https://github.com/keybase/client/blob/master/osx/Keybase/System/KBLaunchCtl.m) creates the launchd.plist for an environment.
+### keybased
 
 The keybased executable is included in `/Applications/Keybase.app/Contents/MacOS/keybased`. A benefit of this approach is that when a user drags the app bundle to `/Applications` they are also installing (and upgrading) keybased.
 
-For example, the launchd plist installed for localhost environment is:
+For example, the launchd plist installed for keybase localhost (debug) environment is:
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
