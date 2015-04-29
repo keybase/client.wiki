@@ -3,7 +3,7 @@
 An environment consists of:
 
 * Home directory
-* Host name
+* Server URL (API)
 * Launchd label
 * Other flags (like debug)
 
