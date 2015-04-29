@@ -80,5 +80,5 @@ If Keybase was installed via homebrew or package, the plist might look like:
 
 ## Keybase CLI
 
-The keybase command line client is located in the app bundle at `/Applications/Keybase.app/Contents/SharedSupport/bin/keybase` and is symlinked to /usr/local/bin/. This is consistent with how apps work, such as SublimeText and the `subl` command.
+The keybase command line client is located in the app bundle at `/Applications/Keybase.app/Contents/SharedSupport/bin/keybase` and is symlinked to `/usr/local/bin/`. This is consistent with how apps work, such as SublimeText and the `subl` command.
 
