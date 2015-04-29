@@ -78,6 +78,8 @@ If Keybase was installed via homebrew or package, the plist might look like:
 </plist>
 ```
 
+It's appropriate to specify `~/Library/Logs/Keybase` as the base directory for logging so it appears in the Console.app.
+
 ## Keybase CLI
 
 The keybase command line client is located in the app bundle at `/Applications/Keybase.app/Contents/SharedSupport/bin/keybase` and is symlinked to `/usr/local/bin/`. This is consistent with how apps work, such as SublimeText and the `subl` command.
