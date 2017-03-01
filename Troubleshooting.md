@@ -15,6 +15,7 @@ On a brand new install of macOS 10.12 there are six free device slots. VMware an
 - Uninstall VirtualBox (if not using)
 - Unload Intel HAXM (if not using): `sudo kextunload -b com.intel.kext.intelhaxm`
 
-Related error messages are:
-KextManager failed to load with status: -603946985
+### Related error messages
+- `KextManager failed to load with status: -603946985`
+
 
