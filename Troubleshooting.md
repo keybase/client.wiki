@@ -12,7 +12,7 @@ On a brand new install of macOS 10.12 there are six free device slots. VMware an
 
 - Unload smb kext (if not connecting to Windows machines): `sudo kextunload -b com.apple.filesystems.smbfs`
 - Quit VMWare (if not using)
-- Uninstall VirtualBox (if not using)
+- Uninstall VirtualBox, and reboot (if not using)
 - Unload Intel HAXM (if not using): `sudo kextunload -b com.intel.kext.intelhaxm`
 
 ### Related error messages
