@@ -1,1 +1,1 @@
-This page seems to need a footer.
+This page needed a footer. This is now here.
