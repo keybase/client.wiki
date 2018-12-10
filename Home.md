@@ -1,1 +1,3 @@
-Security Tested By @sameerphad72 #Hackerone-Bug-bounty
+Keybase's Wiki!
+
+Docs available at https://keybase.io/docs.
