@@ -1,1 +1,1 @@
-Welcome to the client wiki!
+Security Tested By @sameerphad72 #Hackerone-Bug-bounty
